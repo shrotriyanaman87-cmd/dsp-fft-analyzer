@@ -1,5 +1,4 @@
-# dsp-fft-analyzer
-Real-time DSP audio oscilloscope and FFT spectrum analyzer featuring live peak frequency detection and switchable 4th-order Butterworth digital filters.
+
 # Real-Time DSP Oscilloscope & FFT Spectrum Analyzer
 
 A Python-based **Digital Signal Processing (DSP)** tool that captures live microphone audio and visualizes both the **time-domain waveform** and **Hanning-windowed FFT frequency spectrum**, complete with peak frequency detection and real-time Butterworth filtering.
